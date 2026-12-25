@@ -16,12 +16,12 @@ How closely did motor performance and tissue staining approach control levels af
 
 | Project | Research question | Approach |
 | --- | --- | --- |
-| [Drug discovery analytics](https://github.com/jitendrasinghphd/drug-discovery-analytics) | How much indomethacin exposure occurs by hour two? | Pharmacokinetics, Python |
+| [Pharmacokinetic Data Analysis](https://github.com/jitendrasinghphd/pharmacokinetic-data-analysis) | How much indomethacin exposure occurs by hour two? | Pharmacokinetics, Python |
 | [Scientific data quality](https://github.com/jitendrasinghphd/pharma-scientific-data-analytics) | Which theophylline records warrant review? | SQL, offline dashboard |
 | [Neuroscience imaging](https://github.com/jitendrasinghphd/neuroscience-imaging-analysis) | How sensitive is visible TH staining to the threshold? | Image histograms, my iScience paper |
 | [Bulk RNA sequencing](https://github.com/jitendrasinghphd/rna-seq-differential-expression) | Which genes change after pasilla knockdown? | PyDESeq2, sequencing layout adjustment |
 | [Single-cell analysis](https://github.com/jitendrasinghphd/single-cell-transcriptomics) | Do ten clusters recover ten PBMC annotations? | PCA, k-means, adjusted Rand index |
-| [Scientific AI evaluation](https://github.com/jitendrasinghphd/scientific-llm-evaluation) | Can a search system find the right figure in my paper? | Evidence retrieval, error analysis |
+| [Scientific Evidence Retrieval Benchmark](https://github.com/jitendrasinghphd/scientific-evidence-retrieval-benchmark) | Can a search system find the right figure in my paper? | Evidence retrieval, error analysis |
 | [R&D strategy dashboard](https://github.com/jitendrasinghphd/pharma-rd-strategy-dashboard) | When did 142 FDA novel drug approvals occur? | Quarterly trends, offline dashboard |
 
 ### Study Data
