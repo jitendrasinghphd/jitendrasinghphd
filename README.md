@@ -1,6 +1,6 @@
 # Jitendra Singh, PhD, MBA
 
-**Drug discovery · Scientific data analytics at Merck · Cellular neuroscience**
+**Drug Discovery | Translational Biology | Neuroscience | Functional Genomics | Scientific Data Analytics & AI/ML**
 
 I’m a Boston-based scientist. I use experiments and computational analysis to decide which findings support a research decision and which need another look.
 
