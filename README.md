@@ -4,6 +4,14 @@
 
 I’m a Boston-based scientist. I use experiments and computational analysis to decide which findings support a research decision and which need another look.
 
+## Featured research
+
+### [Astrocytic mitochondria and neuronal recovery in Parkinson disease models](https://github.com/jitendrasinghphd/astrocyte-mitochondrial-transfer-parkinsons)
+
+How closely did motor performance and tissue staining approach control levels after mitochondrial delivery? I revisited six panels from my first-author *iScience* paper using Python and R. The interactive dashboard shows how reading precision affects each estimate.
+
+[Explore the analysis](https://github.com/jitendrasinghphd/astrocyte-mitochondrial-transfer-parkinsons) · [View the notebook](https://github.com/jitendrasinghphd/astrocyte-mitochondrial-transfer-parkinsons/blob/main/walkthrough.ipynb) · [Read the paper](https://doi.org/10.1016/j.isci.2026.118138)
+
 ## Selected projects
 
 | Project | Research question | Approach |
