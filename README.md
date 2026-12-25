@@ -26,10 +26,24 @@ These independent, AI-assisted analyses use public datasets and published figure
 - **Scientific data analytics** — At Merck, I build R Shiny dashboards to compare experimental results and investigate discrepancies. I also evaluate AI-generated interpretations against scientific benchmarks.
 - **Cellular neuroscience** — At CSIR–CDRI, I studied how astrocyte-derived mitochondria support injured neurons in Parkinson disease models.
 
-## Selected publication
+## Publications
 
 [Astrocytic mitochondria restore neuronal bioenergetics and function in Parkinson disease models](https://doi.org/10.1016/j.isci.2026.118138)  
-Jitendra Singh, Virendra Tiwari, Alka Sharma and Shubha Shukla · *iScience* (2026)
+**2026** · *iScience* 29, 118138 · First author
+
+[ACE2/ANG-(1-7)/Mas receptor axis activation prevents inflammation and improves cognitive functions in streptozotocin induced rat model of Alzheimer's disease-like phenotypes](https://doi.org/10.1016/j.ejphar.2023.175623)  
+**2023** · *European Journal of Pharmacology* 946, 175623
+
+[Inflection in nutrient transporter genes leads to potential changes in small intestine histomorphology with improved nutrient retention in chicken under dietary synbiotic supplementation](https://doi.org/10.62310/liab.v2i1.75)  
+**2022** · *Letters in Animal Biology* 2(1), 23–31
+
+[Hepatic transcriptome analysis reveals altered lipid metabolism and consequent health indices in chicken supplemented with dietary Bifidobacterium bifidum and mannan-oligosaccharides](https://doi.org/10.1038/s41598-021-97467-1)  
+**2021** · *Scientific Reports* 11, 17895
+
+[Glycogen Synthase Kinase-3β Regulates Equilibrium Between Neurogenesis and Gliogenesis in Rat Model of Parkinson's Disease: a Crosstalk with Wnt and Notch Signaling](https://doi.org/10.1007/s12035-017-0860-4)  
+**2018** · *Molecular Neurobiology* 55, 6500–6517
+
+[View my Google Scholar profile](https://scholar.google.com/citations?hl=en&tzom=240&user=vizpkOIAAAAJ)
 
 ## Education and leadership
 
