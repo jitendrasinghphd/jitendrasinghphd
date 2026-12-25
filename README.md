@@ -2,7 +2,8 @@
 
 **Drug Discovery | Translational Biology | Neuroscience | Functional Genomics | Scientific Data Analytics & AI/ML**
 
-I’m a Boston-based scientist. I use experiments and computational analysis to decide which findings support a research decision and which need another look.
+I am a scientist with a PhD in Biological Sciences - Neuroscience , an MBA in Business Analytics and Machine Learning, and 4+ years of pharmaceutical industry experience at Novartis and Merck.
+My work bridges experimental biology and computational science, spanning drug target validation, human iPSC-derived disease models, functional genomics, cell-based assays and AI-enabled scientific data analysis. I am particularly interested in translating complex biological data into evidence-driven decisions that advance drug discovery and therapeutic development..
 
 ## Featured research
 
