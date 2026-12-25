@@ -1,14 +1,14 @@
 # Jitendra Singh, PhD, MBA
 
-**Cellular neuroscience · Drug discovery · Scientific computing**
+**Drug discovery · Scientific data analytics at Merck · Cellular neuroscience**
 
 I’m a Boston-based scientist interested in how cells respond to injury and how we can tell when a treatment helps. My work spans neuron–glia biology, functional genomics and the analysis of pharmaceutical research data.
 
 ## From experiments to decisions
 
-- **Neuroscience** — During my PhD at CSIR–CDRI, I studied how astrocytes transfer mitochondria to injured neurons. I used imaging and measurements of cellular respiration to investigate neuronal recovery in models of Parkinson’s disease.
 - **Drug discovery** — At Novartis, I combined genetic screens, neuronal assays and gene expression data to test how potential drug targets affect cell function.
-- **Scientific computing** — At Merck, I work on reproducible analysis of experimental data. I build dashboards to investigate unusual results and evaluate whether AI-generated interpretations hold up against scientific evidence.
+- **Scientific data analytics** — At Merck, I work on reproducible analysis of experimental data. I build dashboards to investigate unusual results and evaluate whether AI-generated interpretations hold up against scientific evidence.
+- **Neuroscience** — During my PhD at CSIR–CDRI, I studied how astrocytes transfer mitochondria to injured neurons. I used imaging and measurements of cellular respiration to investigate neuronal recovery in models of Parkinson’s disease.
 
 ## Tools I use
 
