@@ -30,7 +30,7 @@ How closely did motor performance and tissue staining approach control levels af
 
 ### Study Data
 
-These independent, AI-assisted projects use public datasets and published figures. Each repository documents its sources, code, tests and interpretation limits. No employer records are included.
+These independent projects use public datasets and published figures. Each repository documents its sources, code, tests and interpretation limits. No employer records are included.
 
 ## Publications
 
