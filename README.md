@@ -4,7 +4,7 @@
 
 I’m a scientist with 8+ years of research experience, including nearly five years in the pharmaceutical industry at Merck and Novartis. I use experimental biology and machine learning to investigate drug targets, compare results across studies and evaluate scientific claims.
 
-At **Merck**, I build R Shiny applications, automate data review and evaluate AI-generated scientific interpretations against benchmarks. At **Novartis**, I used functional genomics, cellular pharmacology, high-throughput screening and transcriptomic profiling to investigate therapeutic targets and mechanisms of action.
+At **Merck**, my work focuses on scientific data analytics, computational workflow development and AI evaluation in pharmaceutical R&D. I develop interactive dashboards and analytical applications, automate data quality assessments and evaluate model outputs for biological accuracy, reliability and scientific reasoning. At **Novartis**, I used functional genomics, cellular pharmacology, high-throughput screening and transcriptomic profiling to investigate therapeutic targets and mechanisms of action.
 
 My neuroscience research at **CSIR–CDRI** focused on how astrocytes support injured neurons. My first-author paper in *iScience* (Cell Press) examines how astrocyte-derived mitochondria affect neuronal energy production and function.
 
