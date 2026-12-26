@@ -1,6 +1,6 @@
 # Jitendra Singh, PhD, MBA
 
-**Drug Discovery · Scientific Computing & AI · Functional Genomics · Neuroscience · Data Science**
+**Drug Discovery · Scientific Data Analytics & AI · Functional Genomics · Neuroscience · Data Science**
 
 I’m a scientist with 8+ years of research experience, including nearly five years in the pharmaceutical industry at Merck and Novartis. I use experimental biology and machine learning to investigate drug targets, compare results across studies and evaluate scientific claims.
 
