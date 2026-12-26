@@ -1,9 +1,12 @@
 # Jitendra Singh, PhD, MBA
 
-**Drug Discovery | Translational Biology | Neuroscience | Functional Genomics | Scientific Data Analytics & AI/ML**
+**Drug Discovery · Scientific Computing & AI · Functional Genomics · Neuroscience · Data Science**
 
-I am a scientist with a PhD in Biological Sciences - Neuroscience, an MBA in Business Analytics and Machine Learning, and 4+ years of pharmaceutical industry experience at Novartis and Merck.
-My work bridges experimental biology and computational science, spanning drug target validation, human iPSC-derived disease models, functional genomics, cell-based assays and AI-enabled scientific data analysis. I am particularly interested in translating complex biological data into evidence-driven decisions that advance drug discovery and therapeutic development.
+I’m a scientist with 8+ years of research experience, including nearly five years in the pharmaceutical industry at Merck and Novartis. I use experimental biology and machine learning to investigate drug targets, compare results across studies and evaluate scientific claims.
+
+At **Merck**, I build R Shiny applications, automate data review and evaluate AI-generated scientific interpretations against benchmarks. At **Novartis**, I used functional genomics, cellular pharmacology, high-throughput screening and transcriptomic profiling to investigate therapeutic targets and mechanisms of action.
+
+My neuroscience research at **CSIR–CDRI** focused on how astrocytes support injured neurons. My first-author paper in *iScience* (Cell Press) examines how astrocyte-derived mitochondria affect neuronal energy production and function.
 
 ## Featured research
 
@@ -15,25 +18,19 @@ How closely did motor performance and tissue staining approach control levels af
 
 ## Selected projects
 
-| Project | Research question | Approach |
+| Project | Key finding | Methods |
 | --- | --- | --- |
-| [Pharmacokinetic Data Analysis](https://github.com/jitendrasinghphd/pharmacokinetic-data-analysis) | How much indomethacin exposure occurs by hour two? | Pharmacokinetics, Python |
-| [Scientific data quality](https://github.com/jitendrasinghphd/pharma-scientific-data-analytics) | Which theophylline records warrant review? | SQL, offline dashboard |
-| [Neuroscience imaging](https://github.com/jitendrasinghphd/neuroscience-imaging-analysis) | How sensitive is visible TH staining to the threshold? | Image histograms, my iScience paper |
-| [Bulk RNA sequencing](https://github.com/jitendrasinghphd/rna-seq-differential-expression) | Which genes change after pasilla knockdown? | PyDESeq2, sequencing layout adjustment |
-| [Single-cell analysis](https://github.com/jitendrasinghphd/single-cell-transcriptomics) | Do ten clusters recover ten PBMC annotations? | PCA, k-means, adjusted Rand index |
-| [Scientific Evidence Retrieval Benchmark](https://github.com/jitendrasinghphd/scientific-evidence-retrieval-benchmark) | Can a search system find the right figure in my paper? | Evidence retrieval, error analysis |
-| [R&D strategy dashboard](https://github.com/jitendrasinghphd/pharma-rd-strategy-dashboard) | When did 142 FDA novel drug approvals occur? | Quarterly trends, offline dashboard |
+| [Scientific Evidence Retrieval Benchmark](https://github.com/jitendrasinghphd/scientific-evidence-retrieval-benchmark) | Search found the intended figure for 22 of 24 claims. FLAN-T5-small returned six correct verdicts with free generation. | TF-IDF, language model evaluation, error analysis |
+| [Single-Cell Transcriptomics](https://github.com/jitendrasinghphd/single-cell-transcriptomics) | Across 8,569 pancreatic cells from four donors, logistic regression averaged 97.0% accuracy and 0.892 macro F1 on held-out donors. | Donor-level validation, random forests, rare cell recall |
+| [Pharmaceutical Data Analytics](https://github.com/jitendrasinghphd/pharma-scientific-data-analytics) | The model with the lowest mean absolute error changed when I held out entire participants instead of individual samples. | Theophylline pharmacokinetics, regression, SQL quality checks |
+| [RNA-seq Differential Expression](https://github.com/jitendrasinghphd/rna-seq-differential-expression) | After pasilla knockdown, 608 genes showed lower expression and 515 showed higher expression at an adjusted p-value below 0.05. | PyDESeq2, adjustment for sequencing layout |
+| [Neuroscience Imaging Analysis](https://github.com/jitendrasinghphd/neuroscience-imaging-analysis) | Raising the intensity threshold from 32 to 128 reduced the fraction of pixels above the cutoff from 63.4% to 4.9% in one published control image. | Image histograms, threshold sensitivity |
+| [Pharmacokinetic Data Analysis](https://github.com/jitendrasinghphd/pharmacokinetic-data-analysis) | The highest observed indomethacin concentration and the largest area under the curve occurred in different participants. | Python, trapezoidal integration |
+| [Pharmaceutical R&D Strategy Dashboard](https://github.com/jitendrasinghphd/pharma-rd-strategy-dashboard) | The fourth quarter accounted for 42 of 142 FDA novel drug approvals from 2022 through 2024. | Quarterly trends, interactive dashboard |
 
 ### Study Data
 
-These independent, AI-assisted analyses use public datasets and published figures. Each project links its sources and includes an executed notebook, code, tests and interpretation limits. No employer records are included.
-
-## Research experience
-
-- **Drug discovery** — At Novartis, I combined functional genomics, neuronal assays and gene expression data to evaluate drug targets and mechanisms of action.
-- **Scientific data analytics** — At Merck, I build R Shiny dashboards to compare experimental results and investigate discrepancies. I also evaluate AI-generated interpretations against scientific benchmarks.
-- **Cellular neuroscience** — At CSIR–CDRI, I studied how astrocyte-derived mitochondria support injured neurons in Parkinson disease models.
+These independent, AI-assisted projects use public datasets and published figures. Each repository documents its sources, code, tests and interpretation limits. No employer records are included.
 
 ## Publications
 
