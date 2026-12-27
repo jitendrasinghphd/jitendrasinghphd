@@ -47,7 +47,7 @@ These independent projects use public datasets and published figures. Each repos
 **2021** · Nature · *Scientific Reports* 11, 17895
 
 [Glycogen Synthase Kinase-3β Regulates Equilibrium Between Neurogenesis and Gliogenesis in Rat Model of Parkinson's Disease: a Crosstalk with Wnt and Notch Signaling](https://doi.org/10.1007/s12035-017-0860-4)  
-**2018** · Springer · *Molecular Neurobiology* 55, 6500–6517
+**2018** · Springer Nature · *Molecular Neurobiology* 55, 6500–6517
 
 [View my Google Scholar profile](https://scholar.google.com/citations?hl=en&tzom=240&user=vizpkOIAAAAJ)
 
