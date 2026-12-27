@@ -44,7 +44,7 @@ These independent projects use public datasets and published figures. Each repos
 **2022** · LIAB Journal · *Letters in Animal Biology* 2(1), 23–31
 
 [Hepatic transcriptome analysis reveals altered lipid metabolism and consequent health indices in chicken supplemented with dietary Bifidobacterium bifidum and mannan-oligosaccharides](https://doi.org/10.1038/s41598-021-97467-1)  
-**2021** · Nature Portfolio · *Scientific Reports* 11, 17895
+**2021** · Nature · *Scientific Reports* 11, 17895
 
 [Glycogen Synthase Kinase-3β Regulates Equilibrium Between Neurogenesis and Gliogenesis in Rat Model of Parkinson's Disease: a Crosstalk with Wnt and Notch Signaling](https://doi.org/10.1007/s12035-017-0860-4)  
 **2018** · Springer · *Molecular Neurobiology* 55, 6500–6517
